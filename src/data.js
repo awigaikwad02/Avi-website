@@ -15,7 +15,7 @@ export const profile = {
   ],
   tagline:
     "I connect data, AI and technology with commercial strategy - building the systems that help organizations find opportunities, sell smarter and grow.",
-  email: "gaikwad.avi@northeastern.edu",
+  email: "avishkargaikwad0123@gmail.com",
   linkedin: "https://www.linkedin.com/in/avishkar-gaikwad-/",
   calendly: "https://calendly.com/gaikwad-avi/introductory-call",
 };
