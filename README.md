@@ -5,8 +5,8 @@ My personal portfolio site. It covers my background in data analytics, the tools
 ## Featured projects
 
 **The Rack Report**
-A live news and project tracker for the U.S. data center buildout. Headlines refresh every hour and feed a searchable newsroom, a project map and a company tracker.
-Live: https://therackreport.org (code: [datacenter-watch](https://github.com/awigaikwad02/datacenter-watch))
+A news and project tracker for the U.S. data center buildout. Headlines refreshed every hour and fed a searchable newsroom, a project map and a company tracker.
+Archived: the live site is offline, so the portfolio shows a screenshot without a link.
 
 **BuildSignal**
 A construction intelligence dashboard built on 300 real building permits from Chicago and NYC open data. A Python pipeline cleans the records and a scoring model ranks each permit by commercial relevance.

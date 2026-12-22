@@ -1103,6 +1103,15 @@
 .project__shot:hover .project__img {
   transform: scale(1.02);
 }
+/* Screenshot of a project with no live link: no hover lift or zoom. */
+.project__shot--static:hover {
+  transform: none;
+  border-color: var(--border);
+  box-shadow: var(--shadow-sm);
+}
+.project__shot--static:hover .project__img {
+  transform: none;
+}
 .project__img--light,
 :root[data-theme="light"] .project__img--dark {
   display: none;
