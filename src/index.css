@@ -27,10 +27,10 @@
   --photo-ring: #1b1b1b;
   --status: #22c55e;
   /* Red accent: highlights, active states and primary buttons */
-  --brand: #f2525a;
+  --brand: #ff4040;
   --btn-bg: #a11d24;
   --btn-hover: #b3232b;
-  --btn-border: #f2525a;
+  --btn-border: #ff4040;
   --on-btn: #ffffff;
   color-scheme: dark;
 }
@@ -57,7 +57,7 @@
   --photo-ring: #ffffff;
   --status: #15803d;
   /* Red accent: highlights, active states and primary buttons */
-  --brand: #b3191f;
+  --brand: #c41018;
   --btn-bg: #b3191f;
   --btn-hover: #9b151a;
   --btn-border: #b3191f;
