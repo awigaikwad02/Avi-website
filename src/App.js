@@ -5,10 +5,10 @@ import "./App.css";
 import { Navbar } from "./Components/Navbar";
 import { Hero } from "./Components/Hero";
 import { About } from "./Components/About";
-import { Expertise } from "./Components/Expertise";
 import { Impact } from "./Components/Impact";
-import { Experience } from "./Components/Experience";
 import { Projects } from "./Components/Projects";
+import { Experience } from "./Components/Experience";
+import { Expertise } from "./Components/Expertise";
 import { Skills } from "./Components/Skills";
 import { Education } from "./Components/Education";
 import { Contact } from "./Components/Contact";
@@ -44,10 +44,10 @@ export default function App() {
       <main>
         <Hero />
         <About />
-        <Expertise />
         <Impact />
-        <Experience />
         <Projects />
+        <Experience />
+        <Expertise />
         <Skills />
         <Education />
         <Contact />

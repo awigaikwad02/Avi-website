@@ -26,7 +26,7 @@ export const About = () => (
   <section className="section" id="about">
     <div className="container">
       <SectionTitle index="01" kicker="About" title={<>Where data, AI and <span className="hl">commercial strategy</span> meet.</>} />
-      <ScrollStatement text={about.differentiator} />
+      <ScrollStatement text={about.statement} />
       <div className="about">
         <div className="about__text" data-aos="fade-up">
           {about.paragraphs.map((p) => (

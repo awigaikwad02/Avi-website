@@ -9,7 +9,7 @@ const img = (name, theme) => `${process.env.PUBLIC_URL}/projects/img/${name}-${t
 export const Projects = () => (
   <section className="section" id="projects">
     <div className="container">
-      <SectionTitle index="05" kicker="Featured Projects" title={<>Things I've <span className="hl">built.</span></>} />
+      <SectionTitle index="03" kicker="Featured Projects" title={<>Things I've <span className="hl">built.</span></>} />
 
       <div className="projects">
         {projects.map((p, i) => {

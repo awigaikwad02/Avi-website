@@ -9,10 +9,10 @@ export const Expertise = () => {
   const [view, setView] = React.useState("both");
 
   return (
-    <section className="section section--alt" id="expertise">
+    <section className="section" id="expertise">
       <div className="container">
         <SectionTitle
-          index="02" kicker="Expertise"
+          index="05" kicker="Expertise"
           title={<>Two disciplines. One focus: <span className="hl">growth.</span></>}
           center
         />

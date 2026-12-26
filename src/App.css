@@ -245,6 +245,10 @@
   .nav__cta {
     display: none;
   }
+  /* Keeps "Get in touch" and "See my work" side by side. */
+  .hero__cta .btn {
+    padding-inline: 18px;
+  }
 }
 
 /* ---------- Hero ---------- */
@@ -365,20 +369,7 @@
   font-size: clamp(18px, 2.4vw, 24px);
   font-weight: 600;
   color: var(--text);
-}
-.hero__dot {
-  color: var(--text-muted);
-}
-.rotator {
-  display: inline-block;
-  color: var(--accent);
-  animation: roleIn 0.45s ease both;
-}
-@keyframes roleIn {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
-  }
+  text-wrap: balance;
 }
 .hero__tagline {
   max-width: 600px;
@@ -391,6 +382,22 @@
   justify-content: center;
   gap: 12px;
   margin-top: 32px;
+}
+.hero__links {
+  display: flex;
+  gap: 24px;
+  margin-top: 20px;
+}
+.hero__links .link-arrow {
+  font-size: 14.5px;
+}
+/* Contact links in the no-JavaScript version (public/index.html). */
+.hero__static {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 24px;
+  margin: 28px 0 96px;
 }
 .pulse {
   flex-shrink: 0;
@@ -453,6 +460,11 @@
   }
   .toolbelt {
     gap: 5px;
+  }
+  .hero__status {
+    gap: 7px;
+    padding-inline: 12px;
+    font-size: 12.5px;
   }
   .toolbelt__item {
     width: 34px;
@@ -703,10 +715,11 @@
 
 .bento {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 16px;
 }
 .bento__item {
+  grid-column: span 2;
   padding: 26px 24px;
   min-height: 196px;
   display: flex;
@@ -719,7 +732,7 @@
   box-shadow: var(--shadow-md);
 }
 .bento__item--wide {
-  grid-column: span 2;
+  grid-column: span 3;
 }
 .bento__label {
   font-size: 13px;
@@ -752,8 +765,13 @@
     gap: 12px;
   }
   .bento__item {
+    grid-column: auto;
     min-height: 160px;
     padding: 22px 18px;
+  }
+  .bento__item--wide,
+  .bento__item:last-child {
+    grid-column: span 2;
   }
 }
 @media (max-width: 480px) {
@@ -768,7 +786,8 @@
   .bento {
     grid-template-columns: 1fr;
   }
-  .bento__item--wide {
+  .bento__item--wide,
+  .bento__item:last-child {
     grid-column: auto;
   }
 }
@@ -1015,7 +1034,7 @@
 }
 .focus__grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
 }
 .focus__item {
@@ -1023,12 +1042,6 @@
 }
 .focus__item h4 {
   font-size: 19px;
-  margin-bottom: 16px;
-}
-.focus__item .tag {
-  color: var(--accent);
-  background: var(--accent-soft);
-  border-color: var(--accent-line);
 }
 
 @media (max-width: 860px) {

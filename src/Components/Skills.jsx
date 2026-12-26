@@ -6,64 +6,33 @@ import {
   SiSnowflake,
   SiSalesforce,
   SiPython,
-  SiR,
   SiOpenai,
-  SiMicrosoftazure,
-  SiGit,
   SiJira,
-  SiMicrosoftoffice,
 } from "react-icons/si";
 import {
   FiCpu,
-  FiDatabase,
-  FiDollarSign,
-  FiGitMerge,
-  FiGlobe,
-  FiHardDrive,
-  FiLink,
-  FiRepeat,
   FiSearch,
-  FiServer,
   FiShuffle,
-  FiSliders,
-  FiTarget,
   FiTerminal,
   FiTrendingUp,
-  FiUsers,
   FiZap,
 } from "react-icons/fi";
 import { SectionTitle } from "./About";
 import { skillCategories, focus } from "../data";
 
 const icons = {
+  sql: FiTerminal,
+  python: SiPython,
+  snowflake: SiSnowflake,
+  etl: FiShuffle,
   powerbi: SiPowerbi,
   tableau: SiTableau,
   excel: SiMicrosoftexcel,
-  alteryx: FiRepeat,
-  sql: FiTerminal,
-  snowflake: SiSnowflake,
-  sqlserver: FiHardDrive,
   salesforce: SiSalesforce,
-  etl: FiShuffle,
-  model: FiDatabase,
-  python: SiPython,
-  r: SiR,
-  predict: FiTrendingUp,
-  rules: FiGitMerge,
   openai: SiOpenai,
-  chain: FiLink,
-  local: FiServer,
-  rag: FiSearch,
-  tune: FiSliders,
   agent: FiZap,
-  market: FiGlobe,
-  partner: FiUsers,
-  pricing: FiDollarSign,
-  target: FiTarget,
-  azure: SiMicrosoftazure,
-  git: SiGit,
+  predict: FiTrendingUp,
   jira: SiJira,
-  m365: SiMicrosoftoffice,
 };
 
 const all = { id: "all", name: "All" };
@@ -84,7 +53,7 @@ export const Skills = () => {
     );
 
   return (
-    <section className="section" id="skills">
+    <section className="section section--alt" id="skills">
       <div className="container">
         <SectionTitle index="06" kicker="Skills" title={<>The <span className="hl">toolkit.</span></>} />
 
@@ -134,16 +103,9 @@ export const Skills = () => {
             What I'm looking for next
           </h3>
           <div className="focus__grid">
-            {focus.map((f, i) => (
-              <div className="tile focus__item" key={f.title} data-aos="fade-up" data-aos-delay={i * 100}>
-                <h4>{f.title}</h4>
-                <div className="tags">
-                  {f.items.map((it) => (
-                    <span className="tag" key={it}>
-                      {it}
-                    </span>
-                  ))}
-                </div>
+            {focus.map((role, i) => (
+              <div className="tile focus__item" key={role} data-aos="fade-up" data-aos-delay={i * 100}>
+                <h4>{role}</h4>
               </div>
             ))}
           </div>

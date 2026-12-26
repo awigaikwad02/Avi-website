@@ -3,7 +3,7 @@ import { SectionTitle } from "./About";
 import { education } from "../data";
 
 export const Education = () => (
-  <section className="section section--alt" id="education">
+  <section className="section" id="education">
     <div className="container">
       <SectionTitle index="07" kicker="Education" title={<span className="hl">Foundations.</span>} />
       <div className="edu">

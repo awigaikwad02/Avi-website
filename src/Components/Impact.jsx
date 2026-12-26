@@ -35,9 +35,9 @@ export const Impact = () => {
   const [ref, inView] = useInView({ threshold: 0.15 });
 
   return (
-    <section className="section" id="impact">
+    <section className="section section--alt" id="impact">
       <div className="container">
-        <SectionTitle index="03" kicker="Impact" title={<>Results that <span className="hl">move the business.</span></>} />
+        <SectionTitle index="02" kicker="Impact" title={<>Results that <span className="hl">move the business.</span></>} />
         <div className="bento" ref={ref}>
           {impact.map((m, i) => (
             <div

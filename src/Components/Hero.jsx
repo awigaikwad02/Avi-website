@@ -3,6 +3,9 @@ import {
   FiArrowDownRight,
   FiArrowUpRight,
   FiDatabase,
+  FiDownload,
+  FiGithub,
+  FiLinkedin,
   FiMapPin,
 } from "react-icons/fi";
 import {
@@ -15,10 +18,11 @@ import {
   SiMicrosoftexcel,
 } from "react-icons/si";
 import { profile, skillCategories } from "../data";
-import { prefersReducedMotion } from "../hooks/useInView";
 import profilePic from "../assets/profile.jpg";
 
-const marquee = skillCategories.flatMap((c) => c.skills.map((s) => s.name));
+const skills = skillCategories.flatMap((c) => c.skills.map((s) => s.name));
+// Each half of the strip holds the list twice, so the loop also fills wide screens.
+const marquee = [...skills, ...skills];
 
 const tools = [
   { Icon: SiPowerbi, label: "Power BI" },
@@ -30,23 +34,6 @@ const tools = [
   { Icon: FiDatabase, label: "SQL" },
   { Icon: SiMicrosoftexcel, label: "Excel" },
 ];
-
-// Cycles through the role titles with a gentle fade.
-const RotatingRole = ({ words }) => {
-  const [i, setI] = React.useState(0);
-
-  React.useEffect(() => {
-    if (prefersReducedMotion()) return undefined;
-    const id = setInterval(() => setI((n) => (n + 1) % words.length), 2600);
-    return () => clearInterval(id);
-  }, [words.length]);
-
-  return (
-    <span className="rotator" key={i}>
-      {words[i]}
-    </span>
-  );
-};
 
 export const Hero = () => (
   <section className="hero" id="top">
@@ -70,8 +57,7 @@ export const Hero = () => (
         Avishkar <span className="hl">Gaikwad</span>
       </h1>
       <p className="hero__role" data-aos="fade-up" data-aos-delay="120">
-        Data & AI <span className="hero__dot">·</span>{" "}
-        <RotatingRole words={profile.roles} />
+        {profile.headline}
       </p>
       <p className="hero__tagline" data-aos="fade-up" data-aos-delay="180">
         {profile.tagline}
@@ -80,8 +66,19 @@ export const Hero = () => (
         <a href="#contact" className="btn">
           Get in touch <FiArrowUpRight />
         </a>
-        <a href="#experience" className="btn btn--ghost">
+        <a href="#projects" className="btn btn--ghost">
           See my work <FiArrowDownRight />
+        </a>
+        <a href={profile.resume} download className="btn btn--ghost">
+          Download resume <FiDownload />
+        </a>
+      </div>
+      <div className="hero__links" data-aos="fade-up" data-aos-delay="270">
+        <a href={profile.github} target="_blank" rel="noreferrer" className="link-arrow">
+          <FiGithub /> GitHub
+        </a>
+        <a href={profile.linkedin} target="_blank" rel="noreferrer" className="link-arrow">
+          <FiLinkedin /> LinkedIn
         </a>
       </div>
 

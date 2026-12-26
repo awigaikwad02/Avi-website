@@ -4,34 +4,29 @@ export const profile = {
   name: "Avishkar Gaikwad",
   firstName: "Avishkar",
   title: "Data Analyst II",
-  company: "Honeywell Building Technologies",
+  company: "Honeywell Technologies",
   location: "Atlanta, GA",
-  headline: "Data & AI, built for growth.",
-  roles: [
-    "Technical Analytics",
-    "Go-to-Market Strategy",
-    "Commercial Intelligence",
-    "AI Automation",
-  ],
+  headline: "Analytics, AI Programs and Go-to-Market",
   tagline:
-    "I connect data, AI and technology with commercial strategy - building the systems that help organizations find opportunities, sell smarter and grow.",
+    "I turn sales and market data into tools, AI workflows and programs that sales teams use.",
   email: "avishkargaikwad0123@gmail.com",
   linkedin: "https://www.linkedin.com/in/avishkar-gaikwad-/",
+  github: "https://github.com/awigaikwad02",
+  resume: "/Avishkar_Gaikwad_Resume.pdf", // served from public/
   calendly: "https://calendly.com/gaikwad-avi/introductory-call",
 };
 
 export const about = {
+  // Shown large, lighting up word by word on scroll.
+  statement:
+    "I work where data, AI and sales strategy meet. I lead analytics and automation programs from requirements through testing, training and rollout, and I build the data tools behind them.",
   paragraphs: [
-    "I'm a technology-driven analytics and go-to-market professional with 3+ years of experience at the intersection of data, artificial intelligence, business strategy and commercial growth.",
-    "As a Data Analyst II at Honeywell Building Technologies, I build technical solutions and commercial intelligence capabilities that help teams identify market opportunities, optimize sales processes, strengthen partner ecosystems and make data-driven decisions.",
-    "Across Honeywell, KPMG and Thermo Fisher Scientific, I've combined enterprise analytics, AI engineering, business intelligence, consulting and GTM execution - and I'm most interested in how emerging technology and market intelligence can build scalable revenue engines.",
+    "At Honeywell Technologies, I lead a global lead-sharing program, build dashboards for leadership and create AI workflows that help teams find and prioritize opportunities. Before that, I worked with KPMG India and Thermo Fisher Scientific.",
   ],
   highlights: [
     { label: "Years of experience", value: "3+" },
     { label: "Based in", value: "Atlanta" },
   ],
-  differentiator:
-    "I bring technical execution and commercial understanding together. I can work with enterprise data, build analytical systems and automate workflows - then translate those capabilities into market planning, sales effectiveness, partner enablement and business performance.",
 };
 
 // The two complementary disciplines the profile is built around.
@@ -56,11 +51,19 @@ export const disciplines = [
       {
         title: "AI & Automation",
         items: [
-          "Agentic AI workflows for web research & lead enrichment",
-          "LLMs, OpenAI API, LangChain & Ollama",
-          "RAG with FAISS & Chroma vector databases",
-          "Prompt engineering & LoRA fine-tuning",
-          "AI agents & workflow orchestration",
+          "Agentic AI workflows for web research and lead enrichment",
+          "Prompt design and LLM applications",
+          "AI workflow orchestration",
+          "AI training and adoption for sales teams",
+        ],
+      },
+      {
+        title: "Program Delivery",
+        items: [
+          "Requirements and process design",
+          "User testing and rollout planning",
+          "Stakeholder updates across regions",
+          "Training for sellers and partners",
         ],
       },
     ],
@@ -104,28 +107,28 @@ export const disciplines = [
 export const impact = [
   { value: 100, prefix: "$", suffix: "M+", label: "Commercial pipeline", detail: "Made visible to executives through Power BI.", size: "wide" },
   { value: 10000, suffix: "+", label: "Construction projects", detail: "Analyzed to prioritize high-value opportunities.", size: "wide" },
-  { value: 1, prefix: "$", suffix: "M+", label: "Partner framework", detail: "Salesforce-backed channel lead sharing." },
   { value: 12, label: "Market verticals", detail: "Metrics & definitions standardized." },
-  { value: 15, suffix: "%", label: "Profitability lift", detail: "From margin & pricing analysis." },
+  { value: 15, suffix: "%", label: "Profitability improvement", detail: "Contributed through margin and pricing analysis." },
   { value: 60, suffix: "%", label: "Faster preprocessing", detail: "Across 1M+ sales records." },
 ];
 
 export const experience = [
   {
     id: "honeywell",
-    company: "Honeywell Building Technologies",
+    company: "Honeywell Technologies",
     short: "Honeywell",
     role: "Data Analyst II",
     period: "Jan 2025 - Present",
     location: "Atlanta, GA",
     summary:
-      "Commercial analytics, GTM intelligence, partner enablement and technical automation for an enterprise building technologies organization.",
+      "Commercial analytics, GTM intelligence, partner enablement and technical automation.",
     points: [
-      "Architecting a $1M+ Salesforce-backed channel partner lead-sharing framework for deployment across the Americas.",
-      "Leading project intelligence analytics across 10,000+ active construction projects to surface high-priority commercial opportunities.",
-      "Building executive-facing Power BI dashboards with visibility into a commercial pipeline exceeding $100M.",
-      "Developing AI-powered workflows that automate information discovery and lead enrichment.",
-      "Standardizing metrics and reporting definitions across 12 market verticals.",
+      "Lead a global Salesforce lead-sharing program, live in North America with a Europe pilot under way, covering routing rules, testing, training and IT delivery.",
+      "Develop AI-powered workflows that automate information discovery and lead enrichment.",
+      "Help train the sales team to use Microsoft 365 Copilot in daily work.",
+      "Lead project intelligence analytics across 10,000+ active construction projects to surface high-priority commercial opportunities.",
+      "Build executive-facing Power BI dashboards with visibility into a commercial pipeline exceeding $100M.",
+      "Standardize metrics and reporting definitions across 12 market verticals.",
     ],
     tags: ["GTM Intelligence", "Salesforce", "Power BI", "Snowflake", "AI Agents"],
   },
@@ -148,7 +151,7 @@ export const experience = [
   },
   {
     id: "honeywell-intern",
-    company: "Honeywell Building Technologies",
+    company: "Honeywell Technologies",
     short: "Honeywell Intern",
     role: "Analytics Intern",
     period: "May 2024 - Aug 2024",
@@ -179,34 +182,6 @@ export const experience = [
     ],
     tags: ["Strategy", "Market Research", "Due Diligence"],
   },
-  {
-    id: "ifortis",
-    company: "IFortis Corporate",
-    short: "IFortis",
-    role: "Marketing Intern",
-    period: "Jun 2021 - Jul 2021",
-    location: "Remote",
-    summary:
-      "Marketing internship focused on customer engagement and communication.",
-    points: [],
-    tags: ["Customer Service", "Oral Communication"],
-  },
-  {
-    id: "astral",
-    company: "Astral Advertising and Marketing UK Ltd",
-    short: "Astral",
-    role: "Consulting Intern",
-    period: "Sep 2020 - Feb 2021",
-    location: "On-site",
-    summary:
-      "Client-facing consulting internship working alongside the marketing team.",
-    points: [
-      "Worked to understand each client's needs and objectives.",
-      "Partnered with the marketing team to deliver daily progress updates to clients.",
-      "Helped bridge client expectations and the services delivered, strengthening client relationships.",
-    ],
-    tags: ["Customer Service", "Microsoft Excel"],
-  },
 ];
 
 // `icon` keys are resolved in Skills.jsx.
@@ -217,9 +192,7 @@ export const skillCategories = [
     skills: [
       { name: "SQL", icon: "sql", detail: "T-SQL, CTEs, window functions" },
       { name: "Snowflake", icon: "snowflake", detail: "Enterprise analytical datasets" },
-      { name: "SQL Server", icon: "sqlserver", detail: "Reporting datasets" },
       { name: "ETL / ELT", icon: "etl", detail: "Pipelines & validation" },
-      { name: "Data Modeling", icon: "model", detail: "Metrics & reporting models" },
       { name: "Salesforce", icon: "salesforce", detail: "CRM data & SOQL" },
     ],
   },
@@ -230,7 +203,6 @@ export const skillCategories = [
       { name: "Power BI", icon: "powerbi", detail: "DAX, Power Query, RLS" },
       { name: "Tableau", icon: "tableau", detail: "Interactive dashboards" },
       { name: "Excel", icon: "excel", detail: "VBA & Power Query" },
-      { name: "Alteryx", icon: "alteryx", detail: "Workflow automation" },
     ],
   },
   {
@@ -238,9 +210,6 @@ export const skillCategories = [
     name: "Code & ML",
     skills: [
       { name: "Python", icon: "python", detail: "pandas, NumPy, scikit-learn" },
-      { name: "R", icon: "r", detail: "Statistical analysis" },
-      { name: "Predictive Models", icon: "predict", detail: "Propensity & forecasting" },
-      { name: "Association Rules", icon: "rules", detail: "Product affinity" },
     ],
   },
   {
@@ -248,10 +217,6 @@ export const skillCategories = [
     name: "AI",
     skills: [
       { name: "OpenAI API", icon: "openai", detail: "LLM applications" },
-      { name: "LangChain", icon: "chain", detail: "Chains & agents" },
-      { name: "Ollama", icon: "local", detail: "Local open-source LLMs" },
-      { name: "RAG", icon: "rag", detail: "FAISS & Chroma" },
-      { name: "LoRA", icon: "tune", detail: "Fine-tuning" },
       { name: "AI Agents", icon: "agent", detail: "Agentic workflows" },
     ],
   },
@@ -259,47 +224,19 @@ export const skillCategories = [
     id: "gtm",
     name: "GTM",
     skills: [
-      { name: "Market Intelligence", icon: "market", detail: "Vertical & project intel" },
-      { name: "Channel Strategy", icon: "partner", detail: "Partner-led GTM" },
       { name: "Pipeline Analytics", icon: "predict", detail: "Forecasts & KPIs" },
-      { name: "Pricing & Margin", icon: "pricing", detail: "Profitability analysis" },
-      { name: "Sales Enablement", icon: "target", detail: "Lead qualification" },
     ],
   },
   {
     id: "tools",
     name: "Platforms",
     skills: [
-      { name: "Azure", icon: "azure", detail: "Cloud" },
-      { name: "Git", icon: "git", detail: "Version control" },
       { name: "Jira", icon: "jira", detail: "Agile delivery" },
-      { name: "Microsoft 365", icon: "m365", detail: "Collaboration" },
     ],
   },
 ];
 
-export const focus = [
-  {
-    title: "Technical & Engineering",
-    items: [
-      "Data & Analytics Engineering",
-      "AI Engineering & Automation",
-      "Enterprise Business Intelligence",
-      "Applied Machine Learning",
-    ],
-  },
-  {
-    title: "GTM & Strategy",
-    items: [
-      "Go-to-Market Strategy & Operations",
-      "Revenue & Sales Strategy",
-      "Commercial Analytics",
-      "Partner & Channel Strategy",
-      "Market Intelligence",
-      "Revenue Operations & GTM Analytics",
-    ],
-  },
-];
+export const focus = ["AI Project Manager", "GTM Analyst", "Senior Data Analyst"];
 
 export const education = [
   {
@@ -360,8 +297,8 @@ export const projects = [
   },
   {
     id: "notecraft-ai",
-    name: "NoteCraft AI",
-    eyebrow: "AI Study Notes",
+    name: "NoteCraft",
+    eyebrow: "Study Notes",
     tagline: "Turn complex study material into notes you'll actually understand.",
     description:
       "A learning app that organizes PDFs and photos of printed pages into structured notes, flashcards and quizzes. PDF.js and Tesseract OCR run entirely in the browser with no API or backend, and the sample files open prepared demo notes instantly.",

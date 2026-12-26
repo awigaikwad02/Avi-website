@@ -4,6 +4,8 @@ import {
   FiCheck,
   FiChevronRight,
   FiCopy,
+  FiFileText,
+  FiGithub,
   FiLinkedin,
 } from "react-icons/fi";
 import { profile } from "../data";
@@ -24,6 +26,8 @@ export const Contact = () => {
   const links = [
     { icon: FiLinkedin, label: "LinkedIn", href: profile.linkedin },
     { icon: FiCalendar, label: "Book a call", href: profile.calendly },
+    { icon: FiFileText, label: "Resume", href: profile.resume, download: true },
+    { icon: FiGithub, label: "GitHub", href: profile.github },
   ];
 
   return (
@@ -36,9 +40,8 @@ export const Contact = () => {
           Let's talk <span className="hl">growth.</span>
         </h2>
         <p className="contact__text" data-aos="fade-up">
-          Open to roles across data & analytics engineering, applied AI,
-          commercial analytics and go-to-market strategy - or just a good
-          conversation.
+          Open to AI project management, GTM analytics and senior data analyst
+          roles, or just a good conversation.
         </p>
         <div className="contact__cta" data-aos="fade-up">
           <a href={`mailto:${profile.email}`} className="btn btn--large">
@@ -50,12 +53,13 @@ export const Contact = () => {
           </button>
         </div>
         <div className="contact__links" data-aos="fade-up">
-          {links.map(({ icon: Icon, label, href }) => (
+          {links.map(({ icon: Icon, label, href, download }) => (
             <a
               key={label}
               href={href}
               target={href.startsWith("http") ? "_blank" : undefined}
               rel="noreferrer"
+              download={download}
               className="tile contact__link"
             >
               <Icon />

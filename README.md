@@ -12,13 +12,13 @@ Live: https://therackreport.org
 A construction intelligence dashboard built on 300 real building permits from Chicago and NYC open data. A Python pipeline cleans the records and a scoring model ranks each permit by commercial relevance.
 Demo: served from `/projects/buildsignal/` on the site
 
-**NoteCraft AI**
+**NoteCraft**
 A study app that turns PDFs and photos of printed pages into structured notes, flashcards and quizzes. PDF reading and OCR run entirely in the browser, with no backend.
 Demo: served from `/projects/notecraft-ai/` on the site
 
 ## Built with
 
-React, plain CSS, react-icons. The BuildSignal and NoteCraft AI demos are prebuilt apps (React, TypeScript, Vite, Tailwind) placed in `public/projects/`.
+React, plain CSS, react-icons. The BuildSignal and NoteCraft demos are prebuilt apps (React, TypeScript, Vite, Tailwind) placed in `public/projects/`.
 
 ## Project layout
 
