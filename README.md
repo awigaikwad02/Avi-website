@@ -11,10 +11,12 @@ Live: https://therackreport.org
 **BuildSignal**
 A construction intelligence dashboard built on 300 real building permits from Chicago and NYC open data. A Python pipeline cleans the records and a scoring model ranks each permit by commercial relevance.
 Demo: served from `/projects/buildsignal/` on the site
+Code: https://github.com/awigaikwad02/buildsignal
 
 **NoteCraft**
 A study app that turns PDFs and photos of printed pages into structured notes, flashcards and quizzes. PDF reading and OCR run entirely in the browser, with no backend.
 Demo: served from `/projects/notecraft-ai/` on the site
+Code: https://github.com/awigaikwad02/notecraft-ai
 
 ## Built with
 
