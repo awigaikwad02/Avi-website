@@ -4,7 +4,6 @@ import {
   FiCheck,
   FiChevronRight,
   FiCopy,
-  FiFileText,
   FiGithub,
   FiLinkedin,
 } from "react-icons/fi";
@@ -26,7 +25,6 @@ export const Contact = () => {
   const links = [
     { icon: FiLinkedin, label: "LinkedIn", href: profile.linkedin },
     { icon: FiCalendar, label: "Book a call", href: profile.calendly },
-    { icon: FiFileText, label: "Resume", href: profile.resume, download: true },
     { icon: FiGithub, label: "GitHub", href: profile.github },
   ];
 
@@ -53,13 +51,12 @@ export const Contact = () => {
           </button>
         </div>
         <div className="contact__links" data-aos="fade-up">
-          {links.map(({ icon: Icon, label, href, download }) => (
+          {links.map(({ icon: Icon, label, href }) => (
             <a
               key={label}
               href={href}
               target={href.startsWith("http") ? "_blank" : undefined}
               rel="noreferrer"
-              download={download}
               className="tile contact__link"
             >
               <Icon />

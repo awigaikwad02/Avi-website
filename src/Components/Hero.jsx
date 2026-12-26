@@ -3,7 +3,6 @@ import {
   FiArrowDownRight,
   FiArrowUpRight,
   FiDatabase,
-  FiDownload,
   FiGithub,
   FiLinkedin,
   FiMapPin,
@@ -68,9 +67,6 @@ export const Hero = () => (
         </a>
         <a href="#projects" className="btn btn--ghost">
           See my work <FiArrowDownRight />
-        </a>
-        <a href={profile.resume} download className="btn btn--ghost">
-          Download resume <FiDownload />
         </a>
       </div>
       <div className="hero__links" data-aos="fade-up" data-aos-delay="270">

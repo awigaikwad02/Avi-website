@@ -12,7 +12,6 @@ export const profile = {
   email: "avishkargaikwad0123@gmail.com",
   linkedin: "https://www.linkedin.com/in/avishkar-gaikwad-/",
   github: "https://github.com/awigaikwad02",
-  resume: "/Avishkar_Gaikwad_Resume.pdf", // served from public/
   calendly: "https://calendly.com/gaikwad-avi/introductory-call",
 };
 
