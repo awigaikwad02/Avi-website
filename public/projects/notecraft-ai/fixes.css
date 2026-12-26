@@ -1,0 +1,14 @@
+/* Hand-written patches on top of the prebuilt app. Move these into the app source when it is next rebuilt. */
+
+/* Phones: size the landing headline so its last line always fits the screen */
+@media (max-width: 639px) {
+  h1:has(> .whitespace-nowrap) { font-size: min(40px, calc((100vw - 32px) / 9.4)) }
+}
+
+/* Light theme: darker small text so it meets the 4.5:1 readability standard */
+:root:not(.dark) { --ink-3: #5a6861 }
+:root:not(.dark) :is(.text-amber-600, .text-amber-700) { color: #92400e }
+:root:not(.dark) .text-sky-600 { color: #0369a1 }
+:root:not(.dark) .text-sky-700 { color: #075985 }
+:root:not(.dark) .text-rose-600 { color: #be123c }
+:root:not(.dark) .text-emerald-700 { color: #065f46 }

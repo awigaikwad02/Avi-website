@@ -5,7 +5,7 @@ My personal portfolio site. It covers my background in data analytics, the tools
 ## Featured projects
 
 **The Rack Report**
-A live news and project tracker for the U.S. data center buildout. Headlines refresh every hour and feed a searchable newsroom, a project map and a company tracker.
+A news and project tracker for the U.S. data center buildout. A rule-based pipeline turns public headlines into a searchable newsroom, a project map and a company tracker.
 Live: https://therackreport.org
 
 **BuildSignal**

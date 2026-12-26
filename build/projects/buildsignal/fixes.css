@@ -1,0 +1,8 @@
+/* Hand-written patches on top of the prebuilt app. Move these into the app source when it is next rebuilt. */
+
+/* Phones: long keyword lists on Data & Scoring stretched the page to ~1000px wide */
+main .grid > * { min-width: 0 }
+
+/* Light theme: deeper cyan and grey so small text meets the 4.5:1 readability standard */
+:root:not(.dark) { --accent: #0e7490; --bar: #0e7490; --ink-3: #56657a }
+:root:not(.dark) .text-cyan-700 { color: #164e63 }
