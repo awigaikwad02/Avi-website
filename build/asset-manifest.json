@@ -1,14 +1,44 @@
 {
   "files": {
-    "main.css": "/static/css/main.2e955092.css",
-    "main.js": "/static/js/main.49fe0609.js",
+    "main.css": "/static/css/main.cda09599.css",
+    "main.js": "/static/js/main.b641cb2a.js",
+    "static/media/elk-field-full.webp": "/static/media/elk-field-full.3c3b0e307d5211665a32.webp",
+    "static/media/lodge-full.webp": "/static/media/lodge-full.6106f0d801a57c83afa1.webp",
+    "static/media/elephant-full.webp": "/static/media/elephant-full.d6d5b9e08844c3fd154f.webp",
+    "static/media/lion-full.webp": "/static/media/lion-full.de9f4e15ca676f45b62f.webp",
+    "static/media/zebras-full.webp": "/static/media/zebras-full.3cd4ec61d1fe307f29ee.webp",
+    "static/media/elk-field.webp": "/static/media/elk-field.beeb2798d8e04bcc45fa.webp",
+    "static/media/elk-pair-full.webp": "/static/media/elk-pair-full.1a60e2a0476c369e67f8.webp",
+    "static/media/cougar-full.webp": "/static/media/cougar-full.8dd2010c402463114771.webp",
+    "static/media/tower-full.webp": "/static/media/tower-full.2a4e5390a7d325231c3e.webp",
+    "static/media/chimpanzee-full.webp": "/static/media/chimpanzee-full.1a428ae99beb766d287f.webp",
+    "static/media/heron-full.webp": "/static/media/heron-full.7362776a02f13f84bbc3.webp",
+    "static/media/misty-ridges-full.webp": "/static/media/misty-ridges-full.7681156f234ec7733ad8.webp",
+    "static/media/bridge-full.webp": "/static/media/bridge-full.73cfad1f612544ff2821.webp",
+    "static/media/elephant.webp": "/static/media/elephant.288f4c864c833e633c3a.webp",
+    "static/media/boat-full.webp": "/static/media/boat-full.9fe602e3dd860f1bb44f.webp",
+    "static/media/lodge.webp": "/static/media/lodge.476360f1f1e2d3c29c5d.webp",
+    "static/media/lion.webp": "/static/media/lion.65e523e482c6aab98368.webp",
+    "static/media/zebras.webp": "/static/media/zebras.97a6c6a61d142069f05a.webp",
+    "static/media/elk-pair.webp": "/static/media/elk-pair.97c6a7b97ccd6824f924.webp",
+    "static/media/heron.webp": "/static/media/heron.6690c24dbe7e357f52f4.webp",
+    "static/media/cougar.webp": "/static/media/cougar.6fa56cfbfcbe123ca629.webp",
+    "static/media/tower.webp": "/static/media/tower.df30d7856d8571736871.webp",
+    "static/media/chimpanzee.webp": "/static/media/chimpanzee.6b452e2c8379964974c6.webp",
     "static/media/profile.jpg": "/static/media/profile.5d4f634bccf7bd6d7f84.jpg",
+    "static/media/misty-ridges.webp": "/static/media/misty-ridges.d43cec44e7afb2b5703b.webp",
+    "static/media/mountain-sunset-full.webp": "/static/media/mountain-sunset-full.56301a404fed7f69ca50.webp",
+    "static/media/boat.webp": "/static/media/boat.3c4ded7686d1d01670d2.webp",
+    "static/media/bridge.webp": "/static/media/bridge.9727d89eb029fba70f28.webp",
+    "static/media/moon-full.webp": "/static/media/moon-full.66997b8fe64a4222d782.webp",
+    "static/media/moon.webp": "/static/media/moon.e2709048bb174bcdb6d8.webp",
+    "static/media/mountain-sunset.webp": "/static/media/mountain-sunset.4a1589be0b55da61a939.webp",
     "index.html": "/index.html",
-    "main.2e955092.css.map": "/static/css/main.2e955092.css.map",
-    "main.49fe0609.js.map": "/static/js/main.49fe0609.js.map"
+    "main.cda09599.css.map": "/static/css/main.cda09599.css.map",
+    "main.b641cb2a.js.map": "/static/js/main.b641cb2a.js.map"
   },
   "entrypoints": [
-    "static/css/main.2e955092.css",
-    "static/js/main.49fe0609.js"
+    "static/css/main.cda09599.css",
+    "static/js/main.b641cb2a.js"
   ]
 }

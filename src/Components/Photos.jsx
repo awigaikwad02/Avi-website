@@ -1,5 +1,5 @@
 import React from "react";
-import { FiArrowLeft, FiCamera } from "react-icons/fi";
+import { FiArrowLeft } from "react-icons/fi";
 import { Lightbox } from "./Lightbox";
 import { ThemeToggle } from "./Navbar";
 import { RouteLink } from "../hooks/useRoute";
@@ -9,7 +9,6 @@ import { camera, shots } from "../photos";
 const all = shots.map((s, id) => ({ ...s, id }));
 const photos = all.filter((s) => !s.film);
 const films = all.filter((s) => s.film);
-const viewable = photos.filter((s) => s.image);
 const filters = { All: all, Photos: photos, Films: films };
 
 // Player address for a YouTube or Vimeo link, or null for any other site.
@@ -32,26 +31,18 @@ const usePageWidth = () => {
   return width;
 };
 
-const Picture = ({ shot }) =>
-  shot.image ? (
-    <img src={shot.image} alt={shot.alt || ""} loading={shot.id < 2 ? "eager" : "lazy"} />
-  ) : (
-    <span className="shot__empty">
-      {!shot.film && <FiCamera />}
-      {shot.film ? "Your film" : "Your photo"}
-    </span>
-  );
+const Picture = ({ shot }) => <img src={shot.image} alt={shot.alt} loading={shot.id < 3 ? "eager" : "lazy"} />;
 
 const Film = ({ shot }) => {
   const [playing, setPlaying] = React.useState(false);
   const src = embedUrl(shot.film);
-  const label = `Play film${shot.alt ? `: ${shot.alt}` : ""}`;
+  const label = `Play film: ${shot.alt}`;
   if (playing)
     return (
       <iframe
         className="shot__frame"
         src={src}
-        title={shot.alt || "Film"}
+        title={shot.alt}
         allow="autoplay; fullscreen; picture-in-picture"
         allowFullScreen
       />
@@ -62,7 +53,6 @@ const Film = ({ shot }) => {
       <span className="shot__play" aria-hidden="true" />
     </>
   );
-  if (!shot.image) return <div className="shot__frame">{inside}</div>;
   return src ? (
     <button type="button" className="shot__frame" onClick={() => setPlaying(true)} aria-label={label}>
       {inside}
@@ -78,19 +68,17 @@ const Shot = ({ shot, size, onOpen }) => (
   <figure className={`shot ${shot.id === 0 ? "shot--first" : ""}`} style={{ ...size, "--ratio": shot.ratio }} data-aos="fade-up">
     {shot.film ? (
       <Film shot={shot} />
-    ) : shot.image ? (
-      <button type="button" className="shot__frame" onClick={() => onOpen(shot)} aria-label={`Open photo${shot.alt ? `: ${shot.alt}` : ""}`}>
+    ) : (
+      <button type="button" className="shot__frame" onClick={() => onOpen(shot)} aria-label={`Open photo: ${shot.alt}`}>
         <Picture shot={shot} />
       </button>
-    ) : (
-      <div className="shot__frame">
-        <Picture shot={shot} />
-      </div>
     )}
-    <figcaption>
-      <span>{shot.image ? shot.place : "Place"}</span>
-      <span className="mono">{shot.image ? shot.year : "Year"}</span>
-    </figcaption>
+    {(shot.place || shot.year) && (
+      <figcaption>
+        <span>{shot.place}</span>
+        <span className="mono">{shot.year}</span>
+      </figcaption>
+    )}
   </figure>
 );
 
@@ -144,15 +132,15 @@ export const Photos = () => {
             )}
           </div>
 
-          <div className="photos__grid" style={{ columnGap: gap }}>
+          <div className="photos__grid" style={{ gap }}>
             {shown.map((s, i) => (
-              <Shot key={s.id} shot={s} size={sizes[i]} onOpen={(shot) => setOpen(viewable.indexOf(shot))} />
+              <Shot key={s.id} shot={s} size={sizes[i]} onOpen={(shot) => setOpen(photos.indexOf(shot))} />
             ))}
           </div>
         </div>
       </main>
 
-      {open !== null && <Lightbox photos={viewable} index={open} onMove={setOpen} onClose={() => setOpen(null)} />}
+      {open !== null && <Lightbox photos={photos} index={open} onMove={setOpen} onClose={() => setOpen(null)} />}
     </>
   );
 };

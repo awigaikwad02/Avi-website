@@ -1,9 +1,9 @@
 import React from "react";
-import { FiArrowRight, FiCamera } from "react-icons/fi";
+import { FiArrowRight } from "react-icons/fi";
 import { RouteLink } from "../hooks/useRoute";
 import { camera, shots } from "../photos";
 
-const covers = shots.filter((s) => !s.film).slice(0, 3);
+const covers = shots.filter((s) => s.cover);
 
 // Small card near the end of the main page that opens the photo page.
 export const OffTheClock = () => (
@@ -20,9 +20,9 @@ export const OffTheClock = () => (
           </span>
         </div>
         <div className="offclock__stack" aria-hidden="true">
-          {covers.map((s, i) => (
-            <span key={i}>
-              {s.image ? <img src={s.image} alt="" loading="lazy" /> : <FiCamera />}
+          {covers.map((s) => (
+            <span key={s.image}>
+              <img src={s.image} alt="" loading="lazy" />
             </span>
           ))}
         </div>

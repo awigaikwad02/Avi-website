@@ -39,7 +39,7 @@ export const Lightbox = ({ photos, index, onMove, onClose }) => {
       onTouchStart={(e) => (touchX.current = e.touches[0].clientX)}
       onTouchEnd={onTouchEnd}
     >
-      <img key={index} src={photo.full || photo.image} alt={photo.alt || ""} />
+      <img key={index} src={photo.full || photo.image} alt={photo.alt} />
       <div className="lightbox__bar">
         <span>{[photo.place, photo.year].filter(Boolean).join(", ")}</span>
         <span className="mono" aria-live="polite">

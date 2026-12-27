@@ -1290,16 +1290,12 @@
   padding: 8px 10px 8px 34px;
 }
 .offclock__stack span {
-  display: grid;
-  place-items: center;
   width: 132px;
   height: 164px;
   margin-left: -34px;
   overflow: hidden;
   border-radius: 14px;
-  font-size: 22px;
-  color: var(--text-muted);
-  background: linear-gradient(160deg, var(--surface-raised), var(--bg-alt));
+  background: var(--surface-raised);
   border: 1px solid var(--border);
   box-shadow: var(--shadow-md);
   transition: transform 0.35s ease;
@@ -1363,7 +1359,6 @@
 .photos__grid {
   display: flex;
   flex-wrap: wrap;
-  row-gap: 22px;
   margin-top: 28px;
 }
 .photos__intro + .photos__grid {
@@ -1403,25 +1398,6 @@ button.shot__frame {
   font-size: 12px;
   line-height: 1.8;
 }
-.shot__empty {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  font-size: 12.5px;
-  font-weight: 500;
-  color: var(--text-muted);
-}
-.shot__empty svg {
-  font-size: 22px;
-}
-.shot__empty:has(+ .shot__play) {
-  justify-content: flex-end;
-  padding-bottom: 18px;
-}
 
 /* Camera viewfinder corners: always on the first photo, on hover for the rest. */
 .shot__frame::after {
@@ -1443,10 +1419,6 @@ button.shot__frame {
     linear-gradient(var(--c), var(--c)) 100% 100% / 2px var(--l);
   background-repeat: no-repeat;
   transition: opacity 0.25s ease;
-}
-div.shot__frame::after {
-  --c: var(--text);
-  filter: none;
 }
 .shot--first .shot__frame::after,
 button.shot__frame:is(:hover, :focus-visible)::after {
