@@ -1252,6 +1252,328 @@
   }
 }
 
+/* ---------- Off the clock: card on the main page ---------- */
+
+.offclock__card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 40px;
+  padding: 44px;
+}
+.offclock__card:hover {
+  border-color: var(--accent-line);
+}
+.offclock__card h2 {
+  font-size: clamp(24px, 2.8vw, 30px);
+  text-wrap: balance;
+}
+.offclock__card p {
+  margin-top: 10px;
+}
+.offclock__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  font-weight: 600;
+  color: var(--brand);
+}
+.offclock__more svg {
+  transition: transform 0.25s ease;
+}
+.offclock__card:hover .offclock__more svg {
+  transform: translateX(4px);
+}
+.offclock__stack {
+  display: flex;
+  padding: 8px 10px 8px 34px;
+}
+.offclock__stack span {
+  display: grid;
+  place-items: center;
+  width: 132px;
+  height: 164px;
+  margin-left: -34px;
+  overflow: hidden;
+  border-radius: 14px;
+  font-size: 22px;
+  color: var(--text-muted);
+  background: linear-gradient(160deg, var(--surface-raised), var(--bg-alt));
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.35s ease;
+}
+.offclock__stack span:nth-child(1) {
+  transform: rotate(-5deg);
+}
+.offclock__stack span:nth-child(2) {
+  transform: translateY(-8px);
+}
+.offclock__stack span:nth-child(3) {
+  transform: rotate(5deg);
+}
+.offclock__card:hover .offclock__stack span:nth-child(1) {
+  transform: rotate(-8deg) translateX(-8px);
+}
+.offclock__card:hover .offclock__stack span:nth-child(2) {
+  transform: translateY(-14px);
+}
+.offclock__card:hover .offclock__stack span:nth-child(3) {
+  transform: rotate(8deg) translateX(8px);
+}
+.offclock__stack img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 760px) {
+  .offclock__card {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 28px 22px;
+  }
+  .offclock__stack {
+    justify-content: center;
+  }
+  .offclock__stack span {
+    width: 112px;
+    height: 140px;
+  }
+}
+
+/* ---------- Photo page ---------- */
+
+.photos {
+  min-height: 100vh;
+  padding: 132px 0 96px;
+}
+.photos h1 {
+  font-size: clamp(44px, 6.6vw, 76px);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.02;
+}
+.photos__intro {
+  max-width: 560px;
+  margin: 18px 0 34px;
+  font-size: 18px;
+}
+.photos__grid {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 22px;
+  margin-top: 28px;
+}
+.photos__intro + .photos__grid {
+  margin-top: 0;
+}
+.shot__frame {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: var(--ratio);
+  overflow: hidden;
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(160deg, var(--surface-raised), var(--bg-alt));
+  box-shadow: 0 0 0 1px var(--border);
+}
+button.shot__frame {
+  cursor: zoom-in;
+}
+.shot__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.shot__frame:is(button, a):hover img {
+  transform: scale(1.02);
+}
+.shot figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 9px;
+  font-size: 13.5px;
+}
+.shot figcaption .mono {
+  font-size: 12px;
+  line-height: 1.8;
+}
+.shot__empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+.shot__empty svg {
+  font-size: 22px;
+}
+.shot__empty:has(+ .shot__play) {
+  justify-content: flex-end;
+  padding-bottom: 18px;
+}
+
+/* Camera viewfinder corners: always on the first photo, on hover for the rest. */
+.shot__frame::after {
+  --c: #fff;
+  --l: 22px;
+  content: "";
+  position: absolute;
+  inset: 14px;
+  pointer-events: none;
+  opacity: 0;
+  filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.45));
+  background: linear-gradient(var(--c), var(--c)) 0 0 / var(--l) 2px,
+    linear-gradient(var(--c), var(--c)) 0 0 / 2px var(--l),
+    linear-gradient(var(--c), var(--c)) 100% 0 / var(--l) 2px,
+    linear-gradient(var(--c), var(--c)) 100% 0 / 2px var(--l),
+    linear-gradient(var(--c), var(--c)) 0 100% / var(--l) 2px,
+    linear-gradient(var(--c), var(--c)) 0 100% / 2px var(--l),
+    linear-gradient(var(--c), var(--c)) 100% 100% / var(--l) 2px,
+    linear-gradient(var(--c), var(--c)) 100% 100% / 2px var(--l);
+  background-repeat: no-repeat;
+  transition: opacity 0.25s ease;
+}
+div.shot__frame::after {
+  --c: var(--text);
+  filter: none;
+}
+.shot--first .shot__frame::after,
+button.shot__frame:is(:hover, :focus-visible)::after {
+  opacity: 1;
+}
+
+.shot__play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--btn-bg);
+  border: 1px solid var(--btn-border);
+  transform: translate(-50%, -50%);
+  transition: background 0.2s, transform 0.2s;
+}
+.shot__play::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 54%;
+  border-left: 17px solid var(--on-btn);
+  border-block: 10px solid transparent;
+  transform: translate(-50%, -50%);
+}
+.shot__frame:is(button, a):hover .shot__play {
+  background: var(--btn-hover);
+  transform: translate(-50%, -50%) scale(1.06);
+}
+
+/* Full-screen viewer: always dark, so the photo is all you see. */
+.lightbox {
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  padding: 64px 84px 60px;
+  border: 0;
+  color: #f5f5f5;
+  background: #0a0a0a;
+}
+.lightbox[open] {
+  display: grid;
+  place-items: center;
+  animation: lightbox-in 0.25s ease;
+}
+.lightbox::backdrop {
+  background: transparent;
+}
+.lightbox img {
+  max-width: 100%;
+  max-height: 100%;
+  min-height: 0;
+  border-radius: 6px;
+  object-fit: contain;
+  animation: lightbox-in 0.3s ease;
+}
+@keyframes lightbox-in {
+  from {
+    opacity: 0;
+  }
+}
+.lightbox__bar {
+  position: absolute;
+  inset: auto 24px 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 14.5px;
+}
+.lightbox__bar .mono {
+  font-size: 13px;
+}
+.lightbox__btn {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  font-size: 22px;
+  color: #f5f5f5;
+  background: rgba(255, 255, 255, 0.1);
+  transition: background 0.2s;
+}
+.lightbox__btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+.lightbox__btn:focus-visible {
+  outline-color: #f5f5f5;
+}
+.lightbox__btn--close {
+  top: 14px;
+  right: 20px;
+}
+.lightbox__btn--prev {
+  top: calc(50% - 22px);
+  left: 20px;
+}
+.lightbox__btn--next {
+  top: calc(50% - 22px);
+  right: 20px;
+}
+
+@media (max-width: 600px) {
+  .photos {
+    padding: 104px 0 64px;
+  }
+  .lightbox {
+    padding: 68px 0 124px;
+  }
+  .lightbox img {
+    border-radius: 0;
+  }
+  .lightbox__bar {
+    bottom: 84px;
+  }
+  .lightbox__btn--prev,
+  .lightbox__btn--next {
+    top: auto;
+    bottom: 24px;
+  }
+}
+
 /* ---------- Contact ---------- */
 
 .contact__inner {

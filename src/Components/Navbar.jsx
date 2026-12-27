@@ -11,8 +11,16 @@ const links = [
   { id: "skills", label: "Skills" },
 ];
 
-export const Navbar = () => {
+export const ThemeToggle = () => {
   const [{ themename, toggeltheme }] = React.useContext(ThemeContext);
+  return (
+    <button type="button" className="icon-btn" onClick={toggeltheme} aria-label="Toggle theme">
+      {themename === "dark" ? <FiSun /> : <FiMoon />}
+    </button>
+  );
+};
+
+export const Navbar = () => {
   const [open, setOpen] = React.useState(false);
   const [active, setActive] = React.useState("");
   const [scrolled, setScrolled] = React.useState(false);
@@ -64,14 +72,7 @@ export const Navbar = () => {
         </nav>
 
         <div className="nav__actions">
-          <button
-            type="button"
-            className="icon-btn"
-            onClick={toggeltheme}
-            aria-label="Toggle theme"
-          >
-            {themename === "dark" ? <FiSun /> : <FiMoon />}
-          </button>
+          <ThemeToggle />
           <a
             href="#contact"
             className={`btn btn--small nav__cta ${active === "contact" ? "is-active" : ""}`}

@@ -11,11 +11,34 @@ import { Experience } from "./Components/Experience";
 import { Expertise } from "./Components/Expertise";
 import { Skills } from "./Components/Skills";
 import { Education } from "./Components/Education";
+import { OffTheClock } from "./Components/OffTheClock";
 import { Contact } from "./Components/Contact";
 import { Footer } from "./Components/Footer";
+import { Photos } from "./Components/Photos";
 import { prefersReducedMotion } from "./hooks/useInView";
+import { usePath } from "./hooks/useRoute";
+
+const Portfolio = () => (
+  <>
+    <Navbar />
+    <main>
+      <Hero />
+      <About />
+      <Impact />
+      <Projects />
+      <Experience />
+      <Expertise />
+      <Skills />
+      <Education />
+      <OffTheClock />
+      <Contact />
+    </main>
+  </>
+);
 
 export default function App() {
+  const path = usePath();
+
   React.useEffect(() => {
     // Start entrance animations once the loading screen has cleared.
     const start = () =>
@@ -40,18 +63,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <Navbar />
-      <main>
-        <Hero />
-        <About />
-        <Impact />
-        <Projects />
-        <Experience />
-        <Expertise />
-        <Skills />
-        <Education />
-        <Contact />
-      </main>
+      {path === "/photos" ? <Photos /> : <Portfolio />}
       <Footer />
     </div>
   );

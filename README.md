@@ -26,6 +26,7 @@ React, plain CSS, react-icons. The BuildSignal and NoteCraft demos are prebuilt 
 
 ```
 src/data.js          all site text and project details (edit content here)
+src/photos.js        photos and films on the /photos page
 src/Components/      page sections: Hero, About, Experience, Projects, Skills, Contact
 public/projects/     prebuilt demo apps and project screenshots
 public/_redirects    clean URLs for the demo apps
