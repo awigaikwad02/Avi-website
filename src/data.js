@@ -20,7 +20,7 @@ export const about = {
   statement:
     "I work where data, AI and sales strategy meet. I lead analytics and automation programs from requirements through testing, training and rollout, and I build the data tools behind them.",
   paragraphs: [
-    "At Honeywell Technologies, I lead a global lead-sharing program, build dashboards for leadership and create AI workflows that help teams find and prioritize opportunities. Before that, I worked with KPMG India and Thermo Fisher Scientific.",
+    "At Honeywell Technologies, I lead a global lead-sharing program, build dashboards for leadership and create AI workflows that help teams find and prioritize opportunities. Before that, I worked with KPMG India.",
   ],
   highlights: [
     { label: "Years of experience", value: "3+" },

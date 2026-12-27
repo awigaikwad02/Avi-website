@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.ee4733b2.css",
-    "main.js": "/static/js/main.bf2c0b8d.js",
+    "main.js": "/static/js/main.049c526a.js",
     "static/media/elk-field-full.webp": "/static/media/elk-field-full.3c3b0e307d5211665a32.webp",
     "static/media/lodge-full.webp": "/static/media/lodge-full.6106f0d801a57c83afa1.webp",
     "static/media/elephant-full.webp": "/static/media/elephant-full.d6d5b9e08844c3fd154f.webp",
@@ -38,10 +38,10 @@
     "static/media/mountain-sunset.webp": "/static/media/mountain-sunset.4a1589be0b55da61a939.webp",
     "index.html": "/index.html",
     "main.ee4733b2.css.map": "/static/css/main.ee4733b2.css.map",
-    "main.bf2c0b8d.js.map": "/static/js/main.bf2c0b8d.js.map"
+    "main.049c526a.js.map": "/static/js/main.049c526a.js.map"
   },
   "entrypoints": [
     "static/css/main.ee4733b2.css",
-    "static/js/main.bf2c0b8d.js"
+    "static/js/main.049c526a.js"
   ]
 }
