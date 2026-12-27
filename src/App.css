@@ -1194,6 +1194,10 @@
   gap: 56px;
   align-items: start;
 }
+/* Picture on the right: keep it in the wider column, like the others. */
+.project--flip {
+  grid-template-columns: 1fr 1.15fr;
+}
 .project--flip .project__shot {
   order: 2;
 }
