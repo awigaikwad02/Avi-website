@@ -1,5 +1,6 @@
 import React from "react";
 import { about } from "../data";
+import { PhotoTile } from "./PhotoTile";
 import { useScrollProgress } from "../hooks/useScrollProgress";
 
 // Words light up one by one as the statement scrolls through the viewport.
@@ -41,6 +42,7 @@ export const About = () => (
             </div>
           ))}
         </div>
+        <PhotoTile />
       </div>
     </div>
   </section>

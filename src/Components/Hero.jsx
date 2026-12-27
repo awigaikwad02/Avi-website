@@ -2,6 +2,7 @@ import React from "react";
 import {
   FiArrowDownRight,
   FiArrowUpRight,
+  FiCamera,
   FiDatabase,
   FiGithub,
   FiLinkedin,
@@ -17,6 +18,7 @@ import {
   SiMicrosoftexcel,
 } from "react-icons/si";
 import { profile, skillCategories } from "../data";
+import { RouteLink } from "../hooks/useRoute";
 import profilePic from "../assets/profile.jpg";
 
 const skills = skillCategories.flatMap((c) => c.skills.map((s) => s.name));
@@ -76,6 +78,9 @@ export const Hero = () => (
         <a href={profile.linkedin} target="_blank" rel="noreferrer" className="link-arrow">
           <FiLinkedin /> LinkedIn
         </a>
+        <RouteLink to="/photos" className="link-arrow">
+          <FiCamera /> My photos
+        </RouteLink>
       </div>
 
       <ul className="toolbelt" aria-label="Core tools" data-aos="fade-up" data-aos-delay="300">

@@ -1,6 +1,7 @@
 import React from "react";
 import { FiMoon, FiSun, FiMenu, FiX } from "react-icons/fi";
 import { ThemeContext } from "../Context/theme";
+import { RouteLink } from "../hooks/useRoute";
 
 const links = [
   { id: "about", label: "About" },
@@ -49,6 +50,10 @@ export const Navbar = () => {
 
   React.useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
+    // Also when the open menu leads to the photo page.
+    return () => {
+      document.body.style.overflow = "";
+    };
   }, [open]);
 
   return (
@@ -69,6 +74,7 @@ export const Navbar = () => {
               {label}
             </a>
           ))}
+          <RouteLink to="/photos">Photos</RouteLink>
         </nav>
 
         <div className="nav__actions">

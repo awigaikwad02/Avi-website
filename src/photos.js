@@ -2,10 +2,12 @@ import mountainSunset from "./assets/photos/mountain-sunset.webp";
 import mountainSunsetFull from "./assets/photos/mountain-sunset-full.webp";
 import lodge from "./assets/photos/lodge.webp";
 import lodgeFull from "./assets/photos/lodge-full.webp";
+import lodgeCover from "./assets/photos/lodge-cover.webp";
 import mistyRidges from "./assets/photos/misty-ridges.webp";
 import mistyRidgesFull from "./assets/photos/misty-ridges-full.webp";
 import lion from "./assets/photos/lion.webp";
 import lionFull from "./assets/photos/lion-full.webp";
+import lionCover from "./assets/photos/lion-cover.webp";
 import elephant from "./assets/photos/elephant.webp";
 import elephantFull from "./assets/photos/elephant-full.webp";
 import zebras from "./assets/photos/zebras.webp";
@@ -26,6 +28,7 @@ import boat from "./assets/photos/boat.webp";
 import boatFull from "./assets/photos/boat-full.webp";
 import heron from "./assets/photos/heron.webp";
 import heronFull from "./assets/photos/heron-full.webp";
+import heronCover from "./assets/photos/heron-cover.webp";
 import moon from "./assets/photos/moon.webp";
 import moonFull from "./assets/photos/moon-full.webp";
 
@@ -35,7 +38,7 @@ import moonFull from "./assets/photos/moon-full.webp";
 //   image  small version for the page, full  large version shown when opened
 //   ratio  width divided by height, so nothing is cropped
 //   place, year  optional caption
-//   cover  true for the three photos on the card on the main page
+//   cover  small crop, for the three photos shown in the About section
 // Film:  { film, image, alt, ratio, place, year }
 //   film   YouTube or Vimeo link, image  still frame shown before it plays
 
@@ -43,7 +46,6 @@ export const camera = {
   kicker: "Off the clock",
   intro:
     "I like to take pictures, film, and work behind the camera. Here are some of my favorites from the last few years.",
-  teaser: "I like to take pictures and film.",
 };
 
 export const shots = [
@@ -58,7 +60,7 @@ export const shots = [
     full: lodgeFull,
     alt: "Lodge on a mountainside as golden light climbs the trees",
     ratio: 1125 / 2000,
-    cover: true,
+    cover: lodgeCover,
   },
   {
     image: mistyRidges,
@@ -71,7 +73,7 @@ export const shots = [
     full: lionFull,
     alt: "Lion resting on a rock and looking at the camera",
     ratio: 1333 / 2000,
-    cover: true,
+    cover: lionCover,
   },
   {
     image: elephant,
@@ -132,7 +134,7 @@ export const shots = [
     full: heronFull,
     alt: "Heron standing in shallow waves at sunset",
     ratio: 941 / 1672,
-    cover: true,
+    cover: heronCover,
   },
   {
     image: moon,

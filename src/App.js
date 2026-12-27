@@ -11,7 +11,6 @@ import { Experience } from "./Components/Experience";
 import { Expertise } from "./Components/Expertise";
 import { Skills } from "./Components/Skills";
 import { Education } from "./Components/Education";
-import { OffTheClock } from "./Components/OffTheClock";
 import { Contact } from "./Components/Contact";
 import { Footer } from "./Components/Footer";
 import { Photos } from "./Components/Photos";
@@ -30,7 +29,6 @@ const Portfolio = () => (
       <Expertise />
       <Skills />
       <Education />
-      <OffTheClock />
       <Contact />
     </main>
   </>

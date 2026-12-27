@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.cda09599.css",
-    "main.js": "/static/js/main.b641cb2a.js",
+    "main.css": "/static/css/main.ee4733b2.css",
+    "main.js": "/static/js/main.bf2c0b8d.js",
     "static/media/elk-field-full.webp": "/static/media/elk-field-full.3c3b0e307d5211665a32.webp",
     "static/media/lodge-full.webp": "/static/media/lodge-full.6106f0d801a57c83afa1.webp",
     "static/media/elephant-full.webp": "/static/media/elephant-full.d6d5b9e08844c3fd154f.webp",
@@ -30,15 +30,18 @@
     "static/media/mountain-sunset-full.webp": "/static/media/mountain-sunset-full.56301a404fed7f69ca50.webp",
     "static/media/boat.webp": "/static/media/boat.3c4ded7686d1d01670d2.webp",
     "static/media/bridge.webp": "/static/media/bridge.9727d89eb029fba70f28.webp",
+    "static/media/lodge-cover.webp": "/static/media/lodge-cover.6e882c2e15a7ec4c974c.webp",
     "static/media/moon-full.webp": "/static/media/moon-full.66997b8fe64a4222d782.webp",
+    "static/media/heron-cover.webp": "/static/media/heron-cover.0e46986fd19d3a95a0f4.webp",
+    "static/media/lion-cover.webp": "/static/media/lion-cover.ebde28491348aca3aaa8.webp",
     "static/media/moon.webp": "/static/media/moon.e2709048bb174bcdb6d8.webp",
     "static/media/mountain-sunset.webp": "/static/media/mountain-sunset.4a1589be0b55da61a939.webp",
     "index.html": "/index.html",
-    "main.cda09599.css.map": "/static/css/main.cda09599.css.map",
-    "main.b641cb2a.js.map": "/static/js/main.b641cb2a.js.map"
+    "main.ee4733b2.css.map": "/static/css/main.ee4733b2.css.map",
+    "main.bf2c0b8d.js.map": "/static/js/main.bf2c0b8d.js.map"
   },
   "entrypoints": [
-    "static/css/main.cda09599.css",
-    "static/js/main.b641cb2a.js"
+    "static/css/main.ee4733b2.css",
+    "static/js/main.bf2c0b8d.js"
   ]
 }
